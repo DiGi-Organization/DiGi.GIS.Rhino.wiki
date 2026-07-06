@@ -2,6 +2,8 @@
 
 Rhino integration for GIS data, providing coordinate transformations, geographic projections, and shape file import tools inside RhinoCommon.
 
+* **Target Framework:** `net8.0-windows`
+
 ### 🔗 Dependencies
 *   [DiGi.Analytical](https://github.com/ZiolkowskiJakub/DiGi.Analytical/wiki)
 *   [DiGi.Analytical.Rhino](https://github.com/ZiolkowskiJakub/DiGi.Analytical.Rhino/wiki)
